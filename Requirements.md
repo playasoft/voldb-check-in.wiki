@@ -36,15 +36,15 @@ If an individual shift is clicked on, there should be a more detailed view showi
 - Email
 
 ## Pages (Need wireframes)
-- [] Login
-- [] Account
-    - [] Admin
-        - [] When event is ongoing
-        - [] When no event is occurring (error)
-    - [] Regular user (error)
-- [] Departments
-- [] Schedule
-- [] Individual Shift
+- [ ] Login
+- [ ] Account
+    - [ ] Admin
+        - [ ] When event is ongoing
+        - [ ] When no event is occurring (error)
+    - [ ] Regular user (error)
+- [ ] Departments
+- [ ] Schedule
+- [ ] Individual Shift
 
 ## Development roadmap
 - May 10th - Basic prototype to log in with a session cookie
